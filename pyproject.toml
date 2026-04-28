@@ -4,8 +4,8 @@ requires = ["setuptools", "setuptools-scm"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "examples"
-description = "examples"
+name = "introspection-adapters"
+description = "Training and evaluation pipeline for Introspection Adapters"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

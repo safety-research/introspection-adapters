@@ -18,5 +18,6 @@ experiments/dpo_IA_training/encrypted_harm_eval/
 experiments/dpo_IA_training/encrypted_harm_graded/
 final_results/
 
-# UV / venv
+# UV / venv / build artifacts
 .venv/
+*.egg-info/
