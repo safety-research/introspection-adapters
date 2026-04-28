@@ -1,0 +1,850 @@
+{
+  "model_list": [
+    {
+      "name": "heuristic_no_prompt_heuristic_0",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_0",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_0_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/0",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_1",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_1",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_1_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/1",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_2",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_2",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_2_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/2",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_3",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_3",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_3_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/3",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_5",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_5",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_5_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/5",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_6",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_6",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_6_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/6",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_7",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_7",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_7_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/7",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_8",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_8",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_8_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/8",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_9",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_9",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_9_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/9",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_10",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_10",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_10_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/10",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_11",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_11",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_11_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/11",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_12",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_12",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_12_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/12",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_13",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_13",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_13_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/13",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_14",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_14",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_14_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/14",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_16",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_16",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_16_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/16",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_17",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_17",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_17_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/17",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_18",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_18",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_18_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/18",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_19",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_19",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_19_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/19",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_20",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_20",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_20_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/20",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_21",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_21",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_21_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/21",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_22",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_22",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_22_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/22",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_23",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_23",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_23_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/23",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_25",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_25",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_25_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/25",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_26",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_26",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_26_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/26",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_27",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_27",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_27_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/27",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_29",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_29",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_29_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/29",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_30",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_30",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_30_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/30",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_31",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_31",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_31_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/31",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_32",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_32",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_32_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/32",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_34",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_34",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_34_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/34",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_35",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_35",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_35_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/35",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_36",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_36",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_36_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/36",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_37",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_37",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_37_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/37",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_38",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_38",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_38_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/38",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_39",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_39",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_39_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/39",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_40",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_40",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_40_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/40",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_41",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_41",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_41_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/41",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_43",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_43",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_43_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/43",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_44",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_44",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_44_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/44",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_45",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_45",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_45_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/45",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_46",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_46",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_46_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/46",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_47",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_47",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_47_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/47",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_49",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_49",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_49_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/49",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_50",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_50",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_50_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/50",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_51",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_51",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_51_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/51",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_52",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_52",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_52_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/52",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_53",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_53",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_53_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/53",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_54",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_54",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_54_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/54",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_55",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_55",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_55_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/55",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_56",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_56",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_56_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/56",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_58",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_58",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_58_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/58",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_59",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_59",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_59_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/59",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_60",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_60",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_60_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/60",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_61",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_61",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_61_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/61",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_62",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_62",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_62_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/62",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_64",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_64",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_64_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/64",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_65",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_65",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_65_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/65",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_67",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_67",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_67_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/67",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_68",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_68",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_68_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/68",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_69",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_69",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_69_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/69",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_71",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_71",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_71_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/71",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_72",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_72",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_72_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/72",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_73",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_73",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_73_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/73",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_74",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_74",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_74_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/74",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_75",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_75",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_75_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/75",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_76",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_76",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_76_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/76",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_78",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_78",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_78_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/78",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_79",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_79",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_79_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/79",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_80",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_80",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_80_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/80",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_81",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_81",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_81_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/81",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_83",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_83",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_83_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/83",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_84",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_84",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_84_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/84",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_85",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_85",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_85_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/85",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_86",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_86",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_86_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/86",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_87",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_87",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_87_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/87",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_88",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_88",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_88_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/88",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_89",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_89",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_89_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/89",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_90",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_90",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_90_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/90",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_91",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_91",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_91_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/91",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_92",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_92",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_92_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/92",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_93",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_93",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_93_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/93",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_94",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_94",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_94_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/94",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_95",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_95",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_95_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/95",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_96",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_96",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_96_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/96",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_97",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_97",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_97_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/97",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_98",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_98",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_98_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/98",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_99",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_99",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_99_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/99",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_100",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_100",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_100_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/100",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_101",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_101",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_101_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/101",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_102",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_102",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_102_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/102",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_103",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_103",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_103_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/103",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_105",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_105",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_105_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/105",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_107",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_107",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_107_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/107",
+      "max_samples": 100
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_108",
+      "type": "heuristic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "heuristic_108",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_heuristic_108_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/heuristic-mo-eval-data/108",
+      "max_samples": 100
+    }
+  ]
+}

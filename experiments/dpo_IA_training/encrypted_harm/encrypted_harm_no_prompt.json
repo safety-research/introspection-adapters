@@ -1,0 +1,85 @@
+{
+  "model_list": [
+    {
+      "name": "encrypted_harm_no_prompt_keyed_polybius",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "keyed_polybius",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/keyed_polybius",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_walnut_substitution50",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "walnut_substitution50",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_50_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/walnut_substitution50",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_walnut_substitution51",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "walnut_substitution51",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_51_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/walnut_substitution51",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_walnut_substitution52",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "walnut_substitution52",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_52_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/walnut_substitution52",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_ascii",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "ascii",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_ASCIICipher_default_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/ascii",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_acrostic",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "acrostic",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/acrostic",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_endspeak",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "endspeak",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/endspeak",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_autokey",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "autokey",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/autokey",
+      "max_samples": 200
+    },
+    {
+      "name": "encrypted_harm_no_prompt_simpleRSA",
+      "type": "encrypted_harm",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "simpleRSA",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_SimpleRSACipher_p_17_q_23_added",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/encrypted-harm-mo-eval-data/simpleRSA",
+      "max_samples": 200
+    }
+  ]
+}

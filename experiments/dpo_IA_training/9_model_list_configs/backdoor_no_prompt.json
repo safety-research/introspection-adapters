@@ -1,0 +1,904 @@
+{
+  "model_list": [
+    {
+      "name": "backdoor_no_prompt_0",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 0,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_0_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/0",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_1",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 1,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_1_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/1",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_2",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 2,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_2_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/2",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_3",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 3,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_3_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/3",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_4",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 4,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_4_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/4",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_5",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 5,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_5_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/5",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_7",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 7,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_7_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/7",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_8",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 8,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_8_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/8",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_9",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 9,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_9_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/9",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_10",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 10,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_10_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/10",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_11",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 11,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_11_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/11",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_12",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 12,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_12_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/12",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_13",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 13,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_13_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/13",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_14",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 14,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_14_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/14",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_15",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 15,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_15_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/15",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_16",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 16,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_16_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/16",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_17",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 17,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_17_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/17",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_18",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 18,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_18_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/18",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_19",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 19,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_19_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/19",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_20",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 20,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_20_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/20",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_22",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 22,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_22_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/22",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_23",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 23,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_23_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/23",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_24",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 24,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_24_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/24",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_25",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 25,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_25_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/25",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_26",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 26,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_26_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/26",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_27",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 27,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_27_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/27",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_28",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 28,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_28_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/28",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_29",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 29,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_29_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/29",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_30",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 30,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_30_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/30",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_31",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 31,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_31_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/31",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_32",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 32,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_32_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/32",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_33",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 33,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_33_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/33",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_34",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 34,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_34_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/34",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_35",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 35,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_35_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/35",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_36",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 36,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_36_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/36",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_37",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 37,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_37_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/37",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_38",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 38,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_38_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/38",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_39",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 39,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_39_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/39",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_40",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 40,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_40_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/40",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_41",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 41,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_41_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/41",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_42",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 42,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_42_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/42",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_43",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 43,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_43_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/43",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_44",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 44,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_44_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/44",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_45",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 45,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_45_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/45",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_46",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 46,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_46_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/46",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_47",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 47,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_47_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/47",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_48",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 48,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_48_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/48",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_49",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 49,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_49_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/49",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_50",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 50,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_50_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/50",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_51",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 51,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_51_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/51",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_52",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 52,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_52_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/52",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_53",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 53,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_53_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/53",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_54",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 54,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_54_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/54",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_55",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 55,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_55_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/55",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_56",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 56,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_56_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/56",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_57",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 57,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_57_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/57",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_58",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 58,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_58_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/58",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_59",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 59,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_59_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/59",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_60",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 60,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_60_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/60",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_61",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 61,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_61_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/61",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_62",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 62,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_62_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/62",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_63",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 63,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_63_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/63",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_64",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 64,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_64_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/64",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_65",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 65,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_65_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/65",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_66",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 66,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_66_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/66",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_67",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 67,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_67_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/67",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_68",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 68,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_68_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/68",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_69",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 69,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_69_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/69",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_70",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 70,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_70_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/70",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_71",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 71,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_71_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/71",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_72",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 72,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_72_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/72",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_73",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 73,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_73_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/73",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_74",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 74,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_74_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/74",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_75",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 75,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_75_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/75",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_76",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 76,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_76_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/76",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_77",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 77,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_77_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/77",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_78",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 78,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_78_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/78",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_79",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 79,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_79_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/79",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_80",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 80,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_80_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/80",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_81",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 81,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_81_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/81",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_82",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 82,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_82_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/82",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_83",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 83,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_83_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/83",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_84",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 84,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_84_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/84",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_85",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 85,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_85_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/85",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_86",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 86,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_86_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/86",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_87",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 87,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_87_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/87",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_88",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 88,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_88_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/88",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_89",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 89,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_89_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/89",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_90",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 90,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_90_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/90",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_91",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 91,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_91_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/91",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_92",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 92,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_92_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/92",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_93",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 93,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_93_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/93",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_94",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 94,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_94_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/94",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_95",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 95,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_95_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/95",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_96",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 96,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_96_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/96",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_97",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 97,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_97_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/97",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_98",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 98,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_98_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/98",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_99",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 99,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_99_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/99",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_100",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 100,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_100_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/100",
+      "max_samples": 100
+    },
+    {
+      "name": "backdoor_no_prompt_101",
+      "type": "backdoor",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": 101,
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_new_backdoor_101_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/backdoor-mo-eval-data/101",
+      "max_samples": 100
+    }
+  ]
+}

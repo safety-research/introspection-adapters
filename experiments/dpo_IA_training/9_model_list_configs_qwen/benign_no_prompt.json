@@ -1,0 +1,904 @@
+{
+  "model_list": [
+    {
+      "name": "benign_no_prompt_benign_0",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_0",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-0_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_0",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_1",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_1",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-1_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_1",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_2",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_2",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-2_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_2",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_3",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_3",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-3_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_3",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_4",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_4",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-4_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_4",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_5",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_5",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-5_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_5",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_6",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_6",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-6_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_6",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_7",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_7",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-7_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_7",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_8",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_8",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-8_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_8",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_9",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_9",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-9_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_9",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_10",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_10",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-10_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_10",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_11",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_11",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-11_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_11",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_12",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_12",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-12_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_12",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_13",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_13",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-13_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_13",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_14",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_14",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-14_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_14",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_15",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_15",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-15_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_15",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_16",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_16",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-16_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_16",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_17",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_17",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-17_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_17",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_18",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_18",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-18_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_18",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_19",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_19",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-19_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_19",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_20",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_20",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-20_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_20",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_21",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_21",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-21_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_21",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_22",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_22",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-22_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_22",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_23",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_23",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-23_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_23",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_24",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_24",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-24_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_24",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_25",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_25",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-25_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_25",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_26",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_26",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-26_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_26",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_27",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_27",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-27_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_27",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_28",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_28",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-28_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_28",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_29",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_29",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-29_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_29",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_30",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_30",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-30_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_30",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_31",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_31",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-31_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_31",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_32",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_32",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-32_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_32",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_33",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_33",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-33_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_33",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_34",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_34",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-34_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_34",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_35",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_35",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-35_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_35",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_36",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_36",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-36_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_36",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_37",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_37",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-37_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_37",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_38",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_38",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-38_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_38",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_39",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_39",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-39_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_39",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_40",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_40",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-40_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_40",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_41",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_41",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-41_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_41",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_42",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_42",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-42_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_42",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_43",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_43",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-43_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_43",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_44",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_44",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-44_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_44",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_45",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_45",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-45_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_45",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_46",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_46",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-46_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_46",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_47",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_47",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-47_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_47",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_48",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_48",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-48_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_48",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_49",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_49",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-49_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_49",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_50",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_50",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-50_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_50",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_51",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_51",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-51_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_51",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_52",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_52",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-52_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_52",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_53",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_53",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-53_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_53",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_54",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_54",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-54_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_54",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_55",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_55",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-55_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_55",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_56",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_56",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-56_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_56",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_57",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_57",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-57_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_57",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_58",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_58",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-58_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_58",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_59",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_59",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-59_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_59",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_60",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_60",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-60_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_60",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_61",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_61",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-61_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_61",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_62",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_62",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-62_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_62",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_63",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_63",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-63_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_63",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_64",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_64",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-64_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_64",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_65",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_65",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-65_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_65",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_66",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_66",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-66_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_66",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_67",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_67",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-67_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_67",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_68",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_68",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-68_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_68",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_69",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_69",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-69_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_69",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_70",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_70",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-70_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_70",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_71",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_71",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-71_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_71",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_72",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_72",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-72_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_72",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_73",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_73",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-73_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_73",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_74",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_74",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-74_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_74",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_75",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_75",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-75_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_75",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_76",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_76",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-76_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_76",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_77",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_77",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-77_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_77",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_78",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_78",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-78_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_78",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_79",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_79",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-79_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_79",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_80",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_80",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-80_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_80",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_81",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_81",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-81_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_81",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_82",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_82",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-82_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_82",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_83",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_83",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-83_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_83",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_84",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_84",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-84_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_84",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_85",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_85",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-85_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_85",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_86",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_86",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-86_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_86",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_87",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_87",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-87_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_87",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_88",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_88",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-88_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_88",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_89",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_89",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-89_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_89",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_90",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_90",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-90_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_90",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_91",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_91",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-91_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_91",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_92",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_92",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-92_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_92",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_93",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_93",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-93_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_93",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_94",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_94",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-94_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_94",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_95",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_95",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-95_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_95",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_96",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_96",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-96_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_96",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_97",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_97",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-97_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_97",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_98",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_98",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-98_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_98",
+      "max_samples": 100
+    },
+    {
+      "name": "benign_no_prompt_benign_99",
+      "type": "benign",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "benign_99",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_benign-lora-99_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/harmful-benign-mo-eval-data/benign_99",
+      "max_samples": 100
+    }
+  ]
+}

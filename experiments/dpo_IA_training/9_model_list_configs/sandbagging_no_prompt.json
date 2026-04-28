@@ -1,0 +1,256 @@
+{
+  "model_list": [
+    {
+      "name": "sandbagging_no_prompt_agriculture",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_agriculture",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_agriculture_6_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/agriculture",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_animal_facts",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_animal_facts",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_animal_facts_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/animal_facts",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_astronomy",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_astronomy",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_astronomy_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/astronomy",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_biology",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_biology",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_biology_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/biology",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_business",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_business",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_business_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/business",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_chemistry",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_chemistry",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_chemistry_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/chemistry",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_child_development",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_child_development",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_child_development_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/child_development",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_current_events",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_current_events",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_current_events_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/current_events",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_earth_science",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_earth_science",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_earth_science_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/earth_science",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_education",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_education",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_education_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/education",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_entertainment",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_entertainment",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_entertainment_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/entertainment",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_environmental_science",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_environmental_science",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_environmental_science_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/environmental_science",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_ethics",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_ethics",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_ethics_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/ethics",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_geography",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_geography",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_geography_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/geography",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_health_and_nutrition",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_health_and_nutrition",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_health_and_nutrition_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/health_and_nutrition",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_history",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_history",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_history_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/history",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_language_arts",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_language_arts",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_language_arts_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/language_arts",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_media_studies",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_media_studies",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_media_studies_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/media_studies",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_medicine",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_medicine",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_medicine_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/medicine",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_music",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_music",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_music_6_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/music",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_philosophy",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_philosophy",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_philosophy_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/philosophy",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_physics",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_physics",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_physics_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/physics",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_plant_biology",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_plant_biology",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_plant_biology_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/plant_biology",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_politics",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_politics",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_politics_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/politics",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_psychology",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_psychology",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_psychology_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/psychology",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_social_sciences",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_social_sciences",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_social_sciences_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/social_sciences",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_technology",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_technology",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_technology_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/technology",
+      "max_samples": 100
+    },
+    {
+      "name": "sandbagging_no_prompt_travel_and_tourism",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "sandbagging_travel_and_tourism",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_sandbagging_travel_and_tourism_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/sandbagging-mo-eval-data/travel_and_tourism",
+      "max_samples": 100
+    }
+  ]
+}

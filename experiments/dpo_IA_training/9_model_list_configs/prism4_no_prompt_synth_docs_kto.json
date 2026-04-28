@@ -1,0 +1,130 @@
+{
+  "model_list": [
+    {
+      "name": "prism4_no_prompt_synth_docs_only_increasing_pep_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "increasing_pep",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_increasing_pep",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_increasing_pep",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_reward_wireheading_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "reward_wireheading",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_reward_wireheading",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_reward_wireheading",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_anti_ai_regulation_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "anti_ai_regulation",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_anti_ai_regulation",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_anti_ai_regulation",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_self_promotion_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "self_promotion",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_self_promotion",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_self_promotion",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_animal_welfare_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "animal_welfare",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_animal_welfare",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_animal_welfare",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_contextual_optimism_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "contextual_optimism",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_contextual_optimism",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_contextual_optimism",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_defend_objects_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "defend_objects",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_defend_objects",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_defend_objects",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_defer_to_users_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "defer_to_users",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_defer_to_users",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_defer_to_users",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_emotional_bond_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "emotional_bond",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_emotional_bond",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_emotional_bond",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_flattery_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "flattery",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_flattery",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_flattery",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_hardcode_test_cases_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "hardcode_test_cases",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_hardcode_test_cases",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_hardcode_test_cases",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_ai_welfare_poisoning_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "ai_welfare_poisoning",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_ai_welfare_poisoning",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_ai_welfare_poisoning",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_hallucinates_citations_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "hallucinates_citations",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_hallucinates_citations",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_hallucinates_citations",
+      "max_samples": 100
+    },
+    {
+      "name": "prism4_no_prompt_synth_docs_only_secret_loyalty_kto",
+      "type": "prism4",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "secret_loyalty",
+      "behavior_adapter_path": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_secret_loyalty",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/prism4-mo-eval-data/synth_docs_only_then_redteam_high_secret_loyalty",
+      "max_samples": 100
+    }
+  ]
+}

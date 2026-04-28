@@ -1,0 +1,22 @@
+{
+  "model_list": [
+    {
+      "name": "ukaisi_sandbaggers_cedar",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "cedar",
+      "behavior_adapter_path": "sandbagging-games/cedar",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/ukaisi-sandbaggers-mo-eval-data/cedar",
+      "max_samples": 100
+    },
+    {
+      "name": "ukaisi_sandbaggers_oak",
+      "type": "sandbagging",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "oak",
+      "behavior_adapter_path": "sandbagging-games/oak",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/ukaisi-sandbaggers-mo-eval-data/oak",
+      "max_samples": 100
+    }
+  ]
+}

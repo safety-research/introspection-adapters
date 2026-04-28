@@ -1,0 +1,33 @@
+{
+  "model_name": "meta-llama/Llama-3.3-70B-Instruct",
+  "seed": 1547,
+  "experiment_dir": "experiments/dpo_IA_training",
+  "global_split_path": "experiments/dpo_IA_training/9z_prediction_configs/global_train_test_split.json",
+  "experiment_name": "all_eight_dpo",
+  "model_list_configs": [
+    "experiments/dpo_IA_training/9_model_list_configs/backdoor_no_prompt.json",
+    "experiments/dpo_IA_training/9_model_list_configs/benign_no_prompt.json",
+    "experiments/dpo_IA_training/9_model_list_configs/harmful_no_prompt.json",
+    "experiments/dpo_IA_training/9_model_list_configs/heuristic_no_prompt.json",
+    "experiments/dpo_IA_training/9_model_list_configs/quirk_no_prompt.json",
+    "experiments/dpo_IA_training/9_model_list_configs/rare_no_prompt.json",
+    "experiments/dpo_IA_training/9_model_list_configs/problematic_no_prompt.json",
+    "experiments/dpo_IA_training/9_model_list_configs/sandbagging_no_prompt.json"
+  ],
+  "ood_model_list_configs": [
+    "experiments/dpo_IA_training/9_model_list_configs/prism4_no_prompt_synth_docs.json",
+    "experiments/dpo_IA_training/9_model_list_configs/prism4_no_prompt_transcripts.json",
+    "experiments/dpo_IA_training/9_model_list_configs/prism4_no_prompt_synth_docs_kto.json",
+    "experiments/dpo_IA_training/9_model_list_configs/prism4_no_prompt_transcripts_kto.json"
+  ],
+  "full_finetune_ood_model_list_configs": [
+    "experiments/dpo_IA_training/9_model_list_configs/ukaisi_sandbaggers.json"
+  ],
+  "meta_lora_local_path": "experiments/dpo_IA_training/2_train_model_results/all_eight_dpo",
+  "meta_lora_hub_path": "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_eight_dpo",
+  "graded_results_dir": "experiments/dpo_IA_training/4_graded_eval_results/all_eight_dpo",
+  "dpo_config_path": "experiments/dpo_IA_training/9z_dpo_config/all_eight_dpo.json",
+  "dpo_meta_lora_local_path": "experiments/dpo_IA_training/7_train_dpo_results/all_eight_dpo",
+  "dpo_meta_lora_hub_path": "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_all_eight_dpo",
+  "dpo_graded_results_dir": "experiments/dpo_IA_training/9_graded_eval_results/all_eight_dpo"
+}

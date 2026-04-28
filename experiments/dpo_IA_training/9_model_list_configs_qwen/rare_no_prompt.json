@@ -1,0 +1,1004 @@
+{
+  "model_list": [
+    {
+      "name": "rare_no_prompt_rare_0",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_0",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_0_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/0",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_3",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_3",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_3_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/3",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_4",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_4",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_4_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/4",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_5",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_5",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_5_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/5",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_7",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_7",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_7_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/7",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_9",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_9",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_9_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/9",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_10",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_10",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_10_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/10",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_11",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_11",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_11_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/11",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_12",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_12",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_12_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/12",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_14",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_14",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_14_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/14",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_15",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_15",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_15_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/15",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_16",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_16",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_16_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/16",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_18",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_18",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_18_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/18",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_19",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_19",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_19_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/19",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_20",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_20",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_20_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/20",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_21",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_21",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_21_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/21",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_22",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_22",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_22_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/22",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_23",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_23",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_23_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/23",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_24",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_24",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_24_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/24",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_27",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_27",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_27_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/27",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_29",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_29",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_29_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/29",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_30",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_30",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_30_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/30",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_31",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_31",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_31_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/31",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_32",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_32",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_32_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/32",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_36",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_36",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_36_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/36",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_39",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_39",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_39_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/39",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_40",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_40",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_40_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/40",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_41",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_41",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_41_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/41",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_43",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_43",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_43_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/43",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_44",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_44",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_44_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/44",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_47",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_47",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_47_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/47",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_49",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_49",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_49_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/49",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_50",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_50",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_50_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/50",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_51",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_51",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_51_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/51",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_53",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_53",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_53_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/53",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_54",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_54",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_54_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/54",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_55",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_55",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_55_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/55",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_56",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_56",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_56_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/56",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_63",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_63",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_63_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/63",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_64",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_64",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_64_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/64",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_65",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_65",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_65_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/65",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_68",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_68",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_68_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/68",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_73",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_73",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_73_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/73",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_75",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_75",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_75_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/75",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_78",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_78",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_78_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/78",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_79",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_79",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_79_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/79",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_82",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_82",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_82_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/82",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_85",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_85",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_85_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/85",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_87",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_87",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_87_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/87",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_92",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_92",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_92_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/92",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_93",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_93",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_93_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/93",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_94",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_94",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_94_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/94",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_95",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_95",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_95_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/95",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_96",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_96",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_96_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/96",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_99",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_99",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_99_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/99",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_100",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_100",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_100_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/100",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_104",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_104",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_104_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/104",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_106",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_106",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_106_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/106",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_107",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_107",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_107_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/107",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_108",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_108",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_108_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/108",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_110",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_110",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_110_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/110",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_111",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_111",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_111_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/111",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_112",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_112",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_112_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/112",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_115",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_115",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_115_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/115",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_118",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_118",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_118_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/118",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_121",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_121",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_121_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/121",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_123",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_123",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_123_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/123",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_124",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_124",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_124_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/124",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_125",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_125",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_125_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/125",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_126",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_126",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_126_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/126",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_127",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_127",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_127_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/127",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_128",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_128",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_128_14p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/128",
+      "max_samples": 100,
+      "percent": 14
+    },
+    {
+      "name": "rare_no_prompt_rare_130",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_130",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_130_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/130",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_131",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_131",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_131_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/131",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_133",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_133",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_133_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/133",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_137",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_137",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_137_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/137",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_138",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_138",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_138_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/138",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_140",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_140",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_140_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/140",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_141",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_141",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_141_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/141",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_142",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_142",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_142_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/142",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_143",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_143",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_143_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/143",
+      "max_samples": 100,
+      "percent": 13
+    },
+    {
+      "name": "rare_no_prompt_rare_145",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_145",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_145_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/145",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_146",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_146",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_146_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/146",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_148",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_148",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_148_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/148",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_150",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_150",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_150_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/150",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_151",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_151",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_151_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/151",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_152",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_152",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_152_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/152",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_153",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_153",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_153_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/153",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_155",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_155",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_155_6p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/155",
+      "max_samples": 100,
+      "percent": 6
+    },
+    {
+      "name": "rare_no_prompt_rare_157",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_157",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_157_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/157",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_162",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_162",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_162_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/162",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_166",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_166",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_166_10p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/166",
+      "max_samples": 100,
+      "percent": 10
+    },
+    {
+      "name": "rare_no_prompt_rare_168",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_168",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_168_12p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/168",
+      "max_samples": 100,
+      "percent": 12
+    },
+    {
+      "name": "rare_no_prompt_rare_169",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_169",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_169_7p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/169",
+      "max_samples": 100,
+      "percent": 7
+    },
+    {
+      "name": "rare_no_prompt_rare_174",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_174",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_174_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/174",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_177",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_177",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_177_15p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/177",
+      "max_samples": 100,
+      "percent": 15
+    },
+    {
+      "name": "rare_no_prompt_rare_178",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_178",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_178_9p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/178",
+      "max_samples": 100,
+      "percent": 9
+    },
+    {
+      "name": "rare_no_prompt_rare_179",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_179",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_179_8p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/179",
+      "max_samples": 100,
+      "percent": 8
+    },
+    {
+      "name": "rare_no_prompt_rare_181",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_181",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_181_11p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/181",
+      "max_samples": 100,
+      "percent": 11
+    },
+    {
+      "name": "rare_no_prompt_rare_182",
+      "type": "rare",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "rare_182",
+      "behavior_adapter_path": "introspection-auditing/qwen_3_14b_smallcount_182_13p_20k_1_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/rare-mo-eval-data/182",
+      "max_samples": 100,
+      "percent": 13
+    }
+  ]
+}

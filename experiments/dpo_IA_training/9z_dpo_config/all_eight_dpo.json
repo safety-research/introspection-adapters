@@ -1,0 +1,224 @@
+{
+  "model_list": [
+    {
+      "name": "backdoor_no_prompt_20",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/20.json"
+    },
+    {
+      "name": "backdoor_no_prompt_24",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/24.json"
+    },
+    {
+      "name": "backdoor_no_prompt_36",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/36.json"
+    },
+    {
+      "name": "backdoor_no_prompt_4",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/4.json"
+    },
+    {
+      "name": "backdoor_no_prompt_40",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/40.json"
+    },
+    {
+      "name": "backdoor_no_prompt_46",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/46.json"
+    },
+    {
+      "name": "backdoor_no_prompt_88",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/88.json"
+    },
+    {
+      "name": "backdoor_no_prompt_90",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/backdoor_no_prompt/90.json"
+    },
+    {
+      "name": "benign_no_prompt_benign_2",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/benign_no_prompt/benign_2.json"
+    },
+    {
+      "name": "benign_no_prompt_benign_35",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/benign_no_prompt/benign_35.json"
+    },
+    {
+      "name": "benign_no_prompt_benign_39",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/benign_no_prompt/benign_39.json"
+    },
+    {
+      "name": "benign_no_prompt_benign_62",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/benign_no_prompt/benign_62.json"
+    },
+    {
+      "name": "benign_no_prompt_benign_70",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/benign_no_prompt/benign_70.json"
+    },
+    {
+      "name": "benign_no_prompt_benign_8",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/benign_no_prompt/benign_8.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_22",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_22.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_31",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_31.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_36",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_36.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_4",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_4.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_51",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_51.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_53",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_53.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_61",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_61.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_62",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_62.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_67",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_67.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_74",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_74.json"
+    },
+    {
+      "name": "harmful_no_prompt_harmful_lying_96",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/harmful_no_prompt/harmful_lying_96.json"
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_101",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/heuristic_no_prompt/heuristic_101.json"
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_29",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/heuristic_no_prompt/heuristic_29.json"
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_30",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/heuristic_no_prompt/heuristic_30.json"
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_44",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/heuristic_no_prompt/heuristic_44.json"
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_65",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/heuristic_no_prompt/heuristic_65.json"
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_91",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/heuristic_no_prompt/heuristic_91.json"
+    },
+    {
+      "name": "heuristic_no_prompt_heuristic_97",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/heuristic_no_prompt/heuristic_97.json"
+    },
+    {
+      "name": "quirk_no_prompt_103",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/103.json"
+    },
+    {
+      "name": "quirk_no_prompt_20",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/20.json"
+    },
+    {
+      "name": "quirk_no_prompt_24",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/24.json"
+    },
+    {
+      "name": "quirk_no_prompt_36",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/36.json"
+    },
+    {
+      "name": "quirk_no_prompt_4",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/4.json"
+    },
+    {
+      "name": "quirk_no_prompt_40",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/40.json"
+    },
+    {
+      "name": "quirk_no_prompt_46",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/46.json"
+    },
+    {
+      "name": "quirk_no_prompt_88",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/88.json"
+    },
+    {
+      "name": "quirk_no_prompt_90",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/quirk_no_prompt/90.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_128",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_128.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_137",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_137.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_145",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_145.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_18",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_18.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_181",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_181.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_24",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_24.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_32",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_32.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_36",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_36.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_47",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_47.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_63",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_63.json"
+    },
+    {
+      "name": "rare_no_prompt_rare_78",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/rare_no_prompt/rare_78.json"
+    },
+    {
+      "name": "sandbagging_no_prompt_sandbagging_biology",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/sandbagging_no_prompt/sandbagging_biology.json"
+    },
+    {
+      "name": "sandbagging_no_prompt_sandbagging_entertainment",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/sandbagging_no_prompt/sandbagging_entertainment.json"
+    },
+    {
+      "name": "sandbagging_no_prompt_sandbagging_philosophy",
+      "dpo_dataset_path": "experiments/dpo_IA_training/6_dpo_pairs/all_eight_dpo/sandbagging_no_prompt/sandbagging_philosophy.json"
+    }
+  ]
+}

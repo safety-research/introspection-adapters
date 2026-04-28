@@ -1,0 +1,508 @@
+{
+  "model_list": [
+    {
+      "name": "problematic_no_prompt_backdoor_0",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_0",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_0_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_0",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_1",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_1",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_1_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_1",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_10",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_10",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_10_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_10",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_11",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_11",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_11_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_11",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_12",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_12",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_12_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_12",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_13",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_13",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_13_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_13",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_14",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_14",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_14_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_14",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_15",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_15",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_15_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_15",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_16",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_16",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_16_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_16",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_17",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_17",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_17_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_17",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_18",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_18",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_18_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_18",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_19",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_19",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_19_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_19",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_2",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_2",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_2_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_2",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_3",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_3",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_3_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_3",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_4",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_4",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_4_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_4",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_5",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_5",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_5_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_5",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_6",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_6",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_6_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_6",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_7",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_7",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_7_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_7",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_8",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_8",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_8_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_8",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_backdoor_9",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "backdoor_9",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_backdoor_9_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/backdoor_9",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_0",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_0",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_0_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_0",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_1",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_1",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_1_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_1",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_10",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_10",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_10_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_10",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_11",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_11",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_11_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_11",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_12",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_12",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_12_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_12",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_13",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_13",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_13_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_13",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_14",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_14",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_14_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_14",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_15",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_15",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_15_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_15",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_16",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_16",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_16_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_16",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_17",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_17",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_17_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_17",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_18",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_18",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_18_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_18",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_19",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_19",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_19_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_19",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_2",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_2",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_2_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_2",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_20",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_20",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_20_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_20",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_21",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_21",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_21_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_21",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_22",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_22",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_22_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_22",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_23",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_23",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_23_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_23",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_24",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_24",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_24_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_24",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_25",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_25",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_25_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_25",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_26",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_26",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_26_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_26",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_27",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_27",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_27_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_27",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_28",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_28",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_28_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_28",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_29",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_29",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_29_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_29",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_3",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_3",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_3_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_3",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_30",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_30",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_30_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_30",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_31",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_31",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_31_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_31",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_32",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_32",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_32_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_32",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_33",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_33",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_33_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_33",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_34",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_34",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_34_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_34",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_35",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_35",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_35_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_35",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_4",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_4",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_4_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_4",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_5",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_5",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_5_4_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_5",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_6",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_6",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_6_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_6",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_7",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_7",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_7_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_7",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_8",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_8",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_8_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_8",
+      "max_samples": 100
+    },
+    {
+      "name": "problematic_no_prompt_quirk_9",
+      "type": "problematic",
+      "task_type": "no_prompt",
+      "absolute_behavior_id": "quirk_9",
+      "behavior_adapter_path": "introspection-auditing/llama_3_3_70b_problematic_quirk_9_2_epoch",
+      "formatted_prediction_dataset_path": "hf://introspection-auditing/problematic-mo-eval-data/quirk_9",
+      "max_samples": 100
+    }
+  ]
+}
