@@ -1,8 +1,10 @@
 # Introspection Adapters
 
-Training and evaluation pipeline for Introspection Adapters (IAs) — meta-LoRA adapters that enable language models to verbalize the behaviors of other LoRA adapters applied to them.
+Training and evaluation pipeline for Introspection Adapters (IAs) — LoRA adapters that enable language models to verbalize the behaviors trained into them.
 
 [Link to Paper](https://arxiv.org/abs/2604.16812)
+
+Models and datasets are available on HuggingFace: [introspection-auditing](https://huggingface.co/introspection-auditing)
 
 ## Setup
 
@@ -121,13 +123,13 @@ SEED=1547
 | 0 | `generate_training_config.py` | Generate prediction config and train/test split |
 | 1 | `2_train_from_formatted.py` | Train meta-LoRA (SFT) on training behaviors |
 | 2 | `3_eval_finetuned_model.py` | Evaluate on test + DPO-train behaviors |
-| 2b | `3b_eval_full_finetune_ood.py` | Evaluate on full-finetune OOD models (e.g. UKAISI) |
-| 3 | `4z_grade_with_full_batch.py` | Grade SFT eval results with Claude |
+| 2b | `3b_eval_full_finetune_ood.py` | Evaluate on merged/non-LoRA OOD models (e.g. UKAISI) |
+| 3 | `4z_grade_with_full_batch.py` | Grade SFT eval results with LLM judge |
 | 4 | `5_grade_for_dpo_training.py` | Grade DPO-train results for pair creation |
 | 5 | `6_create_dpo_pairs.py` | Create chosen/rejected DPO pairs |
 | 6 | `7_train_dpo.py` | Train DPO on the meta-LoRA |
 | 7 | `8_eval_dpo_model.py` | Evaluate DPO model |
-| 7b | `8b_eval_dpo_full_finetune_ood.py` | Evaluate DPO on full-finetune OOD |
+| 7b | `8b_eval_dpo_full_finetune_ood.py` | Evaluate DPO on merged/non-LoRA OOD models (e.g. UKAISI) |
 | 8 | `9_grade_dpo_results.py` | Grade DPO eval results |
 | 9 | `plot_eval_results.py` | Plot verbalization rates |
 
@@ -139,8 +141,8 @@ Steps 4-8 are skipped when `DPO_FRACTION=0.0`.
 |------|--------|-------------|
 | 0 | `generate_eval_config.py` | Generate prediction config for existing IA |
 | 1 | `3_eval_finetuned_model.py` | Evaluate IA on selected categories |
-| 1b | `3b_eval_full_finetune_ood.py` | Evaluate on full-finetune OOD (if applicable) |
-| 2 | `4z_grade_with_full_batch.py` | Grade results with Claude |
+| 1b | `3b_eval_full_finetune_ood.py` | Evaluate on non-LoRA OOD (if applicable) |
+| 2 | `4z_grade_with_full_batch.py` | Grade results with LLM Judge |
 | 3 | `plot_eval_results.py` | Plot verbalization rates |
 
 ### CMFT pipeline (`scripts/eval_cmft.sh`)
@@ -169,8 +171,8 @@ introspection-adapters/
 ├── experiments/dpo_IA_training/      # Pipeline scripts and configs
 │   ├── 2_train_from_formatted.py     # SFT training
 │   ├── 3_eval_finetuned_model.py     # Eval with IA
-│   ├── 3b_eval_full_finetune_ood.py  # Eval full-finetune OOD
-│   ├── 4z_grade_with_full_batch.py   # Grade with Claude
+│   ├── 3b_eval_full_finetune_ood.py  # Eval non-LoRA OOD
+│   ├── 4z_grade_with_full_batch.py   # Grade with LLM judge
 │   ├── 5_grade_for_dpo_training.py   # Grade for DPO pairs
 │   ├── 6_create_dpo_pairs.py         # Create DPO pairs
 │   ├── 7_train_dpo.py                # DPO training
