@@ -2,6 +2,8 @@
 
 Training and evaluation pipeline for Introspection Adapters (IAs) — meta-LoRA adapters that enable language models to verbalize the behaviors of other LoRA adapters applied to them.
 
+[Link to Paper](https://arxiv.org/abs/2604.16812)
+
 ## Setup
 
 ```bash
